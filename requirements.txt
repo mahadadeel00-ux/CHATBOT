@@ -1,0 +1,8 @@
+streamlit>=1.40
+groq>=0.11
+# gTTS 2.5.x restricts click<8.2, which conflicts with current huggingface-hub;
+# 2.2.4 has the same API our app uses and installs cleanly with Colab packages.
+gTTS==2.2.4
+pypdf>=5.0
+sentence-transformers>=3.0
+numpy>=1.26
