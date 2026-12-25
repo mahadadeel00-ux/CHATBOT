@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#0b5d3b"              # buttons, toggles, focus
+backgroundColor = "#f5f8f4"           # main background
+secondaryBackgroundColor = "#ffffff"  # sidebar, inputs
+textColor = "#173126"
+font = "sans serif"                   # "sans serif" | "serif" | "monospace"
